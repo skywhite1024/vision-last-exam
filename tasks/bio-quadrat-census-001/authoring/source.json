@@ -1,0 +1,38 @@
+{
+ "01": {
+  "index": 0,
+  "source": "00890d0d95e9c6841d98c4c5846f84e09a6f87e7224f0e05872f35856c803ebf.jpg",
+  "domain": "UQ_9",
+  "sha256": "55c683593a8c36a38bed2bca9aa2cd6c75155ab9d5cd35160e47c0fdb2eae3a7"
+ },
+ "02": {
+  "index": 2,
+  "source": "00c381a39bd346465c707995a1ff7c584bff11a9d0044d1cefbc20e6e6c59827.jpg",
+  "domain": "Ukyoto_1",
+  "sha256": "b9cbed7d3727e59c3a2039472d2e8bc33707ff4a25c77cac4773e44058f34866"
+ },
+ "03": {
+  "index": 261,
+  "source": "2e9e372f93542e86ac8f7518e5572c61ef412a48ea53bf8e6e2b21086e67c5f9.jpg",
+  "domain": "NAU_2",
+  "sha256": "c0afaf35e03dc44f7e98a5d2abc0888fd8e09a8ad25e820533b756a66f4102c7"
+ },
+ "04": {
+  "index": 57,
+  "source": "0aa03405bc8a993d4b9b661f4564d8465f020aa1bb7b2d8994baa734f18cfa8a.jpg",
+  "domain": "UQ_10",
+  "sha256": "29833f5233e9a7b6d0de60cac6e64892c5a2238f3af19c8da2b6dc1b40e2d6d5"
+ },
+ "05": {
+  "index": 42,
+  "source": "0794f4a31991992888a5656bbf68dfe769b77f0cc3e91a90df9a9492f1853c85.jpg",
+  "domain": "UQ_8",
+  "sha256": "2e5e41d9c56c2f7020743bb85741bd7828c75af134ccaadd16cd1585643f2ceb"
+ },
+ "06": {
+  "index": 91,
+  "source": "11944b36d9fda4c21a7203421dd4a0de61b9d9a8c8448d3418dea4e28c31450a.jpg",
+  "domain": "NAU_3",
+  "sha256": "844249027f09ffd3e8d9f1f932c4d87ab1c7304dfe10aab401f329f6b76397b6"
+ }
+}

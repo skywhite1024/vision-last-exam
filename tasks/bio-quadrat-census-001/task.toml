@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-quadrat-census-001"
+version = "0.1.0"
+description = "Recover a point census of overlapping field heads with separate omission, duplication and density limits"
+keywords = ["vle","crop census","point localization","crowding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Hugging Face"
+source_id = "Etienne-David/GlobalWheatHeadDataset2021@d223a227ee21fca3dbab9605d3fbcdcc2e33abc5/test"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 6
+image_resolution = "1024x1024"
+reward_rule = "Each quadrat: maximum one-to-one matching at inclusive 24 px, precision and recall >= 80%, count within 10%, all required."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 600
+cpus = 3
+memory_mb = 3072
+storage_mb = 5120
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

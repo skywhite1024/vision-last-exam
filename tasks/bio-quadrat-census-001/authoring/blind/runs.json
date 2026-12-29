@@ -1,0 +1,73 @@
+{
+  "files": {
+    "tasks/bio-quadrat-census-001/environment/Dockerfile": "ea9b94847b7d8f47cf494aab53d783a3a57a03ae39e1a59c687beba389fd470f",
+    "tasks/bio-quadrat-census-001/environment/assets/01.png": "87186f906e54f0a5d91ca8e4e26943bce1e6170df65aed6d2b37b21bf7f88f42",
+    "tasks/bio-quadrat-census-001/environment/assets/02.png": "0ad8ffd72172365c748d000a755080c316fc170f885c5b14f33075d9b9e46c8d",
+    "tasks/bio-quadrat-census-001/environment/assets/03.png": "0c7776fbb2b134d83a4625f00b47f7a6ec37fc6c0f1929e444be40585114b0f5",
+    "tasks/bio-quadrat-census-001/environment/assets/04.png": "fa7967a3a417ba7d1e453fe9c5d0d80893a936158c65f07602c66fe7cb4f3f30",
+    "tasks/bio-quadrat-census-001/environment/assets/05.png": "ff66fba0fe1e29f76b6f8da547d5de72c80ffb9ed483e18281d7382123ab2959",
+    "tasks/bio-quadrat-census-001/environment/assets/06.png": "107f2fed5a488b37c183f76da853850611bbcc240e32114183e53d23a0d3ee89",
+    "tasks/bio-quadrat-census-001/instruction.md": "6571f95c3f22b7d7ca47cd994533c8f484a2344675fcbe8d14898dff2d871abf",
+    "tasks/bio-quadrat-census-001/task.toml": "54120e7eaf094882bca67555ed5dc436807fe08bbbc90281bd8610729e5bb015",
+    "tasks/bio-quadrat-census-001/tests/evaluate.py": "ed67460b931d324d09d53e565e5edf8ba31aae866c4e2e16ca795fef901b8c66",
+    "tasks/bio-quadrat-census-001/tests/gt.json": "6967666ee7deaebe142ccc48af47d532409e6ed298e4010f5c6960e28c6ae21d",
+    "tasks/bio-quadrat-census-001/tests/test.sh": "a96e2eaf323dad758a4165ee3319cd27cc5322aca1ff691b7453e3ddd71f5fb9"
+  },
+  "runs": [
+    {
+      "ordinal": 1,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "elapsed_seconds": 1048.75,
+      "network": "none",
+      "web_search_calls": 0,
+      "answer_sha256": "4f0569aeed8214f671af57ef4d39b1e6c7b7486546250f3621d1853895abe1e1",
+      "reward": 0
+    },
+    {
+      "ordinal": 2,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "elapsed_seconds": 1547.65,
+      "network": "none",
+      "web_search_calls": 0,
+      "answer_sha256": "17decf1c1f06f655fcf6ce408e6d2a549722e1705a43d204249854915137f07b",
+      "reward": 0
+    },
+    {
+      "ordinal": 3,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "elapsed_seconds": 1573.71,
+      "network": "none",
+      "web_search_calls": 0,
+      "answer_sha256": "5d48e23e7bb863c3560f614a3b9594db01003de4be25365cb22ab8fd408d659e",
+      "reward": 0
+    },
+    {
+      "ordinal": 4,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "elapsed_seconds": 1389.97,
+      "network": "none",
+      "web_search_calls": 0,
+      "answer_sha256": "ee9babce19373bc68b7a629f63acecdd2607f83777d9b7f5002ae4cb582725e6",
+      "reward": 0
+    },
+    {
+      "ordinal": 5,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "elapsed_seconds": 1465.01,
+      "network": "none",
+      "web_search_calls": 0,
+      "answer_sha256": "c0b9db0f0299ae1348505af34a9e25954c5cf7c9597faa8c5708c018870c4a62",
+      "reward": 0
+    }
+  ]
+}

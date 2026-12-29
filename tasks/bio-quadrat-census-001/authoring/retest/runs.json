@@ -1,0 +1,492 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "cli": "codex-cli 0.177.1",
+  "web_search_calls": 0,
+  "network": "none",
+  "cpus": 3,
+  "memory_mib": 3072,
+  "timeout_seconds": 3600,
+  "runs": [
+    {
+      "file": "answer-01.json",
+      "answer_sha256": "94708c56cb864409b17900dadd1449bfc8dd34f792282351c20bcf9a431dd960",
+      "elapsed_seconds": 1575.55,
+      "tool_calls": 268,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 106,
+            "submitted": 106,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 57,
+            "submitted": 61,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 84,
+            "submitted": 87,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 65,
+            "submitted": 66,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 76,
+            "submitted": 81,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 67,
+            "submitted": 67,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-02.json",
+      "answer_sha256": "f902690099aa8c351f84b994d28ed26a9c443ec19ba1c9fb37cfa37546fdc203",
+      "elapsed_seconds": 1406.12,
+      "tool_calls": 296,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 105,
+            "submitted": 106,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 59,
+            "submitted": 62,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 86,
+            "submitted": 90,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 66,
+            "submitted": 69,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 78,
+            "submitted": 83,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 67,
+            "submitted": 68,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-03.json",
+      "answer_sha256": "e0f46a89aeee52681b6430ff14f5fa315daf4266663954da40e2fb2780ef5959",
+      "elapsed_seconds": 1179.93,
+      "tool_calls": 305,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 106,
+            "submitted": 106,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 56,
+            "submitted": 59,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 85,
+            "submitted": 88,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 64,
+            "submitted": 65,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 75,
+            "submitted": 82,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 68,
+            "submitted": 69,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-04.json",
+      "answer_sha256": "60eb20776fa4cb20ed6464078596c906eb2fce0212fd61a4214304620c70be0b",
+      "elapsed_seconds": 1064.5,
+      "tool_calls": 309,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 103,
+            "submitted": 103,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 54,
+            "submitted": 57,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 85,
+            "submitted": 86,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 60,
+            "submitted": 61,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 71,
+            "submitted": 77,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 66,
+            "submitted": 67,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-05.json",
+      "answer_sha256": "c67f6589196e838857272eb2b5b1879f1050f1f9da1fb0f9aa25b37b5cb5432c",
+      "elapsed_seconds": 1880.91,
+      "tool_calls": 310,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 104,
+            "submitted": 104,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 57,
+            "submitted": 60,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 84,
+            "submitted": 88,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 66,
+            "submitted": 67,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 75,
+            "submitted": 78,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 67,
+            "submitted": 67,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-06.json",
+      "answer_sha256": "5b7f346a9fcae4ff82ccd65b8ea3b84c92384f8759e5074605cb7bc4a765b01a",
+      "elapsed_seconds": 1478.82,
+      "tool_calls": 289,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 104,
+            "submitted": 105,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 56,
+            "submitted": 59,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 86,
+            "submitted": 89,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 65,
+            "submitted": 66,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 71,
+            "submitted": 77,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 67,
+            "submitted": 68,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-07.json",
+      "answer_sha256": "b638012ddd55ad3c2305f2585d6e59e29ab2e9c175c482f8a05adac30bcf3d8f",
+      "elapsed_seconds": 1427.87,
+      "tool_calls": 248,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 110,
+            "submitted": 110,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 55,
+            "submitted": 58,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 84,
+            "submitted": 86,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 63,
+            "submitted": 65,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 76,
+            "submitted": 81,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 67,
+            "submitted": 67,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-08.json",
+      "answer_sha256": "33ed8bd074343df1db7210ca77f72d52681eb06e21218f9b876122fead816ec9",
+      "elapsed_seconds": 1454.04,
+      "tool_calls": 272,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 105,
+            "submitted": 105,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 56,
+            "submitted": 58,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 84,
+            "submitted": 85,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 61,
+            "submitted": 61,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 75,
+            "submitted": 82,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 67,
+            "submitted": 67,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-09.json",
+      "answer_sha256": "d7d865877cf4d39cf1355047d1efda89cf6246c9c7ea6e790c62961deac66561",
+      "elapsed_seconds": 1597.62,
+      "tool_calls": 301,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 106,
+            "submitted": 106,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 57,
+            "submitted": 60,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 85,
+            "submitted": 89,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 63,
+            "submitted": 64,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 77,
+            "submitted": 82,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 68,
+            "submitted": 69,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "file": "answer-10.json",
+      "answer_sha256": "123cf410074cd4022999324e2df4a3b6f222fa14642ff0fb89614f9ecd733e26",
+      "elapsed_seconds": 1379.17,
+      "tool_calls": 258,
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "scenes": {
+          "01": {
+            "matched": 103,
+            "submitted": 103,
+            "reference": 142,
+            "pass": false
+          },
+          "02": {
+            "matched": 57,
+            "submitted": 59,
+            "reference": 82,
+            "pass": false
+          },
+          "03": {
+            "matched": 84,
+            "submitted": 85,
+            "reference": 87,
+            "pass": true
+          },
+          "04": {
+            "matched": 65,
+            "submitted": 66,
+            "reference": 83,
+            "pass": false
+          },
+          "05": {
+            "matched": 77,
+            "submitted": 80,
+            "reference": 96,
+            "pass": false
+          },
+          "06": {
+            "matched": 66,
+            "submitted": 67,
+            "reference": 69,
+            "pass": true
+          }
+        }
+      }
+    }
+  ]
+}

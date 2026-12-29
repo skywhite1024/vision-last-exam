@@ -1,0 +1,42 @@
+{
+  "valid": true,
+  "reward": 0,
+  "scenes": {
+    "01": {
+      "matched": 102,
+      "submitted": 102,
+      "reference": 142,
+      "pass": false
+    },
+    "02": {
+      "matched": 56,
+      "submitted": 56,
+      "reference": 82,
+      "pass": false
+    },
+    "03": {
+      "matched": 84,
+      "submitted": 85,
+      "reference": 87,
+      "pass": true
+    },
+    "04": {
+      "matched": 63,
+      "submitted": 63,
+      "reference": 83,
+      "pass": false
+    },
+    "05": {
+      "matched": 73,
+      "submitted": 78,
+      "reference": 96,
+      "pass": false
+    },
+    "06": {
+      "matched": 66,
+      "submitted": 66,
+      "reference": 69,
+      "pass": true
+    }
+  }
+}
